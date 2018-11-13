@@ -1,1 +1,3 @@
-Welcome to the newsOrigin wiki!
+Requirements
+UI wireframe design
+timeline
